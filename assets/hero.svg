@@ -41,14 +41,14 @@
 <g clip-path="url(#hc-name1)"><g class="hrise"><text class="hd" x="54" y="214" font-size="104" fill="#f4f2ff" letter-spacing="2">PRANAV</text></g></g>
 <g clip-path="url(#hc-name2)"><g class="hrise2"><text class="hd" x="54" y="318" font-size="104" fill="url(#hg-name)" letter-spacing="2">KHAJURIA.</text></g></g>
 <text class="hm hfade" x="60" y="381" font-size="19" fill="#9a97b8">I'm a</text>
-<g clip-path="url(#hc-role)"><text class="hr hr0 hb" x="124" y="381" font-size="25" font-weight="700" fill="#2bd9ff">AI / ML builder</text><text class="hr hr1 hb" x="124" y="381" font-size="25" font-weight="700" fill="#ff4f8b">distributed-systems tinkerer</text><text class="hr hr2 hb" x="124" y="381" font-size="25" font-weight="700" fill="#2bd9ff">GenAI intern @ BSERC</text><text class="hr hr3 hb" x="124" y="381" font-size="25" font-weight="700" fill="#ff4f8b">maker of offline-first tools</text></g>
-<g class="hfade2"><text class="hb" x="60" y="428" font-size="19" fill="#f4f2ff" opacity=".86">I build things from scratch to understand them: databases,</text>
-<text class="hb" x="60" y="454" font-size="19" fill="#f4f2ff" opacity=".86">consensus, graph neural nets and AI tools that run offline.</text></g>
+<g clip-path="url(#hc-role)"><text class="hr hr0 hb" x="124" y="381" font-size="25" font-weight="700" fill="#2bd9ff">AI / ML engineer in the making</text><text class="hr hr1 hb" x="124" y="381" font-size="25" font-weight="700" fill="#ff4f8b">RAG &amp; LLM-eval builder</text><text class="hr hr2 hb" x="124" y="381" font-size="25" font-weight="700" fill="#2bd9ff">distributed-systems tinkerer</text><text class="hr hr3 hb" x="124" y="381" font-size="25" font-weight="700" fill="#ff4f8b">national-level table tennis player</text></g>
+<g class="hfade2"><text class="hb" x="60" y="428" font-size="19" fill="#f4f2ff" opacity=".86">B.Tech CS (AI/ML) at PES University. I build RAG</text>
+<text class="hb" x="60" y="454" font-size="19" fill="#f4f2ff" opacity=".86">systems, offline AI tools and distributed systems.</text></g>
 <g class="hfade3 hm" font-size="14" fill="#9a97b8">
- <rect x="60" y="480" width="216" height="32" rx="16" fill="#13122a" stroke="#2a2850"/>
- <circle cx="80" cy="496" r="5" fill="#2bd9ff"/><text x="94" y="501">GenAI Intern · BSERC</text>
- <rect x="288" y="480" width="262" height="32" rx="16" fill="#13122a" stroke="#2a2850"/>
- <circle cx="308" cy="496" r="5" fill="#ff4f8b"/><text x="322" y="501">20 public repos · Dec 2026</text>
+ <rect x="60" y="480" width="196" height="32" rx="16" fill="#13122a" stroke="#2a2850"/>
+ <circle cx="80" cy="496" r="5" fill="#2bd9ff"/><text x="94" y="501">Bengaluru, India</text>
+ <rect x="268" y="480" width="286" height="32" rx="16" fill="#13122a" stroke="#2a2850"/>
+ <circle cx="288" cy="496" r="5" fill="#ff4f8b"/><text x="302" y="501">AI Intern · Bharat Space Edu.</text>
 </g>
 <g class="hpor">
  <rect x="620" y="56" width="320" height="400" rx="26" fill="#13122a"/>
