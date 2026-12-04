@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=3" alt="Hello world, I'm Pranav Khajuria: B.Tech CS (AI/ML) at PES University, Bengaluru" width="100%">
+  <img src="./assets/hero.svg?v=4" alt="Hello world, I'm Pranav Khajuria: B.Tech CS (AI/ML) at PES University, Bengaluru" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/about-life.svg?v=3" alt="What I do: RAG and LLM systems, LLM evaluation, distributed systems, robotics and vision. Outside the terminal: table tennis and hackathons" width="100%">
+  <img src="./assets/about-life.svg?v=4" alt="What I do: RAG and LLM systems, LLM evaluation, distributed systems, robotics and vision. Outside the terminal: table tennis and hackathons" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg?v=3" alt="Tech stack: Python, PyTorch, Hugging Face, scikit-learn, FAISS, ChromaDB, Ollama, Whisper, Java, C, SQL, Go, FastAPI, Docker, Kubernetes, Linux, ROS 2, OpenCV" width="100%">
+  <img src="./assets/stack.svg?v=4" alt="Tech stack: Python, PyTorch, Hugging Face, scikit-learn, FAISS, ChromaDB, Ollama, Whisper, Java, C, SQL, Go, FastAPI, Docker, Kubernetes, Linux, ROS 2, OpenCV" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/id-dashboard.svg?v=3" alt="ID card and dashboard: 95% top-1 retrieval, grading accuracy 49.4% to 73.0%, 1M+ legal chunks indexed, 87.3% contract classification accuracy" width="100%">
+  <img src="./assets/id-dashboard.svg?v=4" alt="ID card and dashboard: 95% top-1 retrieval, grading accuracy 49.4% to 73.0%, 1M+ legal chunks indexed, 87.3% contract classification accuracy; highlights include AI internship and Kodikon mentorship" width="100%">
 </p>
 
 ## Experience
@@ -36,13 +36,14 @@ Built a Python data processing and classification pipeline for 400+ real-world c
 
 ## Beyond code
 
+- **Mentoring:** Mentor at **Kodikon**, Embrione's national-level hackathon, for the Accessible Cybersecurity track, helping teams build practical security tools for small businesses. 3 of the teams I mentored made the Top 10
 - **Hackathons:** Top 10 finishes at Hack Colossus, National AI Hackathon, Click-a-Thon India and Code Breaker Challenge
 - **Table tennis:** National-level player, inter-department champion, college team member, and coach trained at SAI NSNIS
 - **Clubs:** Technical Head, ARCH (AI/ML club) · Logistics member, AURA
 - **Scholarship:** 2× Distinction Scholarship winner, PES University
 
 <p align="center">
-  <img src="./assets/connect.svg?v=3" alt="Let's build something: connect with Pranav" width="100%">
+  <img src="./assets/connect.svg?v=4" alt="Let's build something: connect with Pranav" width="100%">
 </p>
 
 <p align="center">
