@@ -1,17 +1,21 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=4" alt="Hello world, I'm Pranav Khajuria: B.Tech CS (AI/ML) at PES University, Bengaluru" width="100%">
+  <img src="./assets/hero.svg?v=5" alt="Hello world, I'm Pranav Khajuria: B.Tech CS (AI/ML) at PES University, Bengaluru" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/about-life.svg?v=4" alt="What I do: RAG and LLM systems, LLM evaluation, distributed systems, robotics and vision. Outside the terminal: table tennis and hackathons" width="100%">
+  <img src="./assets/summary.svg?v=5" alt="Summary: I'm a Computer Science student at PES University, specialising in AI and Machine Learning, with strong fundamentals in data structures and algorithms, operating systems, computer networks and databases, plus coursework in cloud computing, machine learning, advanced data analytics, explainable AI and large language models." width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg?v=4" alt="Tech stack: Python, PyTorch, Hugging Face, scikit-learn, FAISS, ChromaDB, Ollama, Whisper, Java, C, SQL, Go, FastAPI, Docker, Kubernetes, Linux, ROS 2, OpenCV" width="100%">
+  <img src="./assets/about-life.svg?v=5" alt="What I do: RAG and LLM systems, LLM evaluation, data and ML pipelines, distributed and cloud systems, robotics and vision. Project spotlight: JustiRAG, VivaVoice, RepliCore" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/id-dashboard.svg?v=4" alt="ID card and dashboard: 95% top-1 retrieval, grading accuracy 49.4% to 73.0%, 1M+ legal chunks indexed, 87.3% contract classification accuracy; highlights include AI internship and Kodikon mentorship" width="100%">
+  <img src="./assets/stack.svg?v=5" alt="Tech stack: Python, Java, C, SQL, JavaScript, Go, PyTorch, Hugging Face, scikit-learn, LLMs, RAG, FastAPI, Ollama, ChromaDB, FAISS, OpenCV, ROS 2, Linux, Git, Docker, Kubernetes" width="100%">
+</p>
+
+<p align="center">
+  <img src="./assets/id-dashboard.svg?v=5" alt="ID card and dashboard: 95% top-1 retrieval, grading accuracy 49.4% to 73.0%, 1M+ legal chunks indexed, 87.3% contract classification accuracy; highlights include AI internship and Kodikon mentorship" width="100%">
 </p>
 
 ## Experience
@@ -34,16 +38,12 @@ Built a Python data processing and classification pipeline for 400+ real-world c
 | [**llm-eval-lab**](https://github.com/Pranavthatenough/llm-eval-lab) | A hands-on course in testing LLM systems: hallucination, prompt injection, RAG and agent scoring, all local. | Python · Ollama |
 | [**mini-redis**](https://github.com/Pranavthatenough/mini-redis) · [**mini-kafka**](https://github.com/Pranavthatenough/mini-kafka) | Redis in Go and Kafka in Java, built from scratch to learn how they really work. | Go · Java |
 
-## Beyond code
-
-- **Mentoring:** Mentor at **Kodikon**, Embrione's national-level hackathon, for the Accessible Cybersecurity track, helping teams build practical security tools for small businesses. 3 of the teams I mentored made the Top 10
-- **Hackathons:** Top 10 finishes at Hack Colossus, National AI Hackathon, Click-a-Thon India and Code Breaker Challenge
-- **Table tennis:** National-level player, inter-department champion, college team member, and coach trained at SAI NSNIS
-- **Clubs:** Technical Head, ARCH (AI/ML club) · Logistics member, AURA
-- **Scholarship:** 2× Distinction Scholarship winner, PES University
+<p align="center">
+  <img src="./assets/beyond-code.svg?v=5" alt="Beyond code: mentor at Kodikon where 3 of my teams made the Top 10; Top 10 finishes at Hack Colossus, National AI Hackathon, Click-a-Thon India and Code Breaker Challenge; national-level table tennis player, inter-department champion and SAI NSNIS coach; Technical Head of ARCH AI/ML club; 2x Distinction Scholarship winner" width="100%">
+</p>
 
 <p align="center">
-  <img src="./assets/connect.svg?v=4" alt="Let's build something: connect with Pranav" width="100%">
+  <img src="./assets/connect.svg?v=5" alt="Let's build something: connect with Pranav" width="100%">
 </p>
 
 <p align="center">

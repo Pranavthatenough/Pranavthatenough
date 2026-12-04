@@ -45,10 +45,12 @@
 <g class="hfade2"><text class="hb" x="60" y="428" font-size="19" fill="#f4f2ff" opacity=".86">B.Tech CS (AI/ML) at PES University. I build RAG</text>
 <text class="hb" x="60" y="454" font-size="19" fill="#f4f2ff" opacity=".86">systems, offline AI tools and distributed systems.</text></g>
 <g class="hfade3 hm" font-size="14" fill="#9a97b8">
- <rect x="60" y="480" width="196" height="32" rx="16" fill="#13122a" stroke="#2a2850"/>
- <circle cx="80" cy="496" r="5" fill="#2bd9ff"/><text x="94" y="501">Bengaluru, India</text>
- <rect x="268" y="480" width="286" height="32" rx="16" fill="#13122a" stroke="#2a2850"/>
- <circle cx="288" cy="496" r="5" fill="#ff4f8b"/><text x="302" y="501">AI Intern · Bharat Space Edu.</text>
+ <rect x="60" y="480" width="284" height="32" rx="16" fill="#13122a" stroke="#2a2850"/>
+ <circle cx="80" cy="496" r="5" fill="#2bd9ff"/><text x="94" y="501">AI Intern · Bharat Space Edu.</text>
+ <rect x="356" y="480" width="306" height="32" rx="16" fill="#13122a" stroke="#2a2850"/>
+ <circle cx="376" cy="496" r="5" fill="#ff4f8b"/><text x="390" y="501">Research Intern · PES University</text>
+ <rect x="674" y="480" width="180" height="32" rx="16" fill="#13122a" stroke="#2a2850"/>
+ <circle cx="694" cy="496" r="5" fill="#2bd9ff"/><text x="708" y="501">Bengaluru, India</text>
 </g>
 <g class="hpor">
  <rect x="620" y="56" width="320" height="400" rx="26" fill="#13122a"/>
